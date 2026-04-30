@@ -10,13 +10,14 @@ import org.springframework.kafka.annotation.EnableKafka;
 @Configuration
 public class KafkaConfig {
 
-  /** The model mapper.
-   *
-   * @return the model mapper.
-   */
-  @Bean
-  public ModelMapper modelMapper() {
-    return new ModelMapper();
-  }
+    /**
+     * The model mapper.
+     *
+     * @return the model mapper.
+     */
+    @Bean
+    public ModelMapper modelMapper() {
+        return new ModelMapper();
+    }
 
 }
