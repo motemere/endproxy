@@ -13,7 +13,6 @@ import org.springframework.stereotype.Component;
 public class Consumer {
 
     private final MessageService messageService;
-    private static final String TOPIC_NAME = "${topic.name}";
     private static final Logger LOG = Logger.getLogger(Consumer.class.getName());
 
     @Autowired
@@ -26,7 +25,7 @@ public class Consumer {
      *
      * @param message the message to be processed
      */
-    @KafkaListener(topics = TOPIC_NAME, groupId = "default")
+    @KafkaListener(topics = "${topic.name}", groupId = "default")
     public void consumeMessage(String message) throws JsonProcessingException {
         LOG.info(String.format("Message consumed: %s", message));
 
