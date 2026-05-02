@@ -31,25 +31,19 @@ configurations {
 
 dependencies {
     implementation 'me.motemere:testproject-dto:1.0.1'
-
-    implementation 'org.springframework.boot:spring-boot-starter-opentelemetry'
-    implementation 'org.springframework.boot:spring-boot-starter-actuator'
-    implementation 'io.micrometer:micrometer-registry-prometheus'
-
-    implementation 'org.springframework.boot:spring-boot-starter-web'
-//    implementation "org.springframework.integration:spring-integration-websocket:7.0.4"
-
     implementation 'com.fasterxml.jackson.core:jackson-databind'
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    implementation 'org.springframework.boot:spring-boot-starter-opentelemetry'
 
+    implementation 'io.micrometer:micrometer-registry-prometheus'
     implementation 'org.springframework.kafka:spring-kafka'
-    testImplementation 'org.springframework.boot:spring-boot-kafka'
+    implementation 'org.modelmapper:modelmapper:3.2.6'
+
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testImplementation 'org.springframework.kafka:spring-kafka-test'
 
     mockitoAgent('org.mockito:mockito-core') { transitive = false }
-
-    implementation 'org.modelmapper:modelmapper:3.2.6'
-    implementation 'org.springframework.boot:spring-boot-starter'
 }
 
 test {
